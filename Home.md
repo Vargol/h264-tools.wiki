@@ -6,7 +6,7 @@ ldecod is part of the H264 reference software suite at http://iphome.hhi.de/sueh
 
 Using these tools to Convert 3D blu-ray 'rips' to SDS 3D mkv files for watching in VR head sets.
 
-These are example steps, doing this way requires ~ 0.5TB of disk space.
+These are example steps, doing this way requires over 1TB of disk space.
 There's a script on the wiki to do the conversion from the rip using named pipes so that you only need the
 disk space of the rip nd the finale video, it also uses ffprobe to set some values hard coded in this example.
 
@@ -22,7 +22,7 @@ use ldecod to extract the left eye and right eye views
                     
 `ldecod -p DecodeAllLayers=1 -p InputFile=demuxed.h264 -p OutputFile=dec.yuv -p Silent=1`
 
-This will create two very large files called dec_ViewId0000.yuv dec_ViewId0001.yuv (approx 60G per hour of movie run time each).  Use to merge them into one very large file.
+This will create two very large files called dec_ViewId0000.yuv and dec_ViewId0001.yuv (approx 45G per 10 minutes of movie run time each).  Use to merge them into one very large file.
 
 `yuvsbspipe -w 1920 -h 1080 -n 48 -l dec_ViewId0000.yuv -r dec_ViewId0001.yuv -sbs -o sbs.yuv &`
 
