@@ -1,6 +1,8 @@
 Welcome to the h264-tools wiki!
 
-This is a 'port' of carat/h64-tools to MacOS. Not a lot of porting needed just a header needed removing.
+This is a 'port' of carrardt/h64-tools to MacOS. Not a lot of porting needed just a header needed removing.
+ldecod is part of the H264 reference software suite at http://iphome.hhi.de/suehring/tml/
+
 
 Using these tools to Convert 3D blu-ray 'rips' to SDS 3D mkv files for watching in VR head sets.
 
