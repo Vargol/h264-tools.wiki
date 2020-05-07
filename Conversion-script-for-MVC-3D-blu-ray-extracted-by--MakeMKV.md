@@ -2,8 +2,11 @@ Save this into a script, make it executable and run it using the input file then
 
 
 `mkfifo dec_ViewId0000.yuv`
+
 `mkfifo dec_ViewId0001.yuv`
+
 `mkfifo sbs.yuv`
+
 `mkfifo demuxed.h264 `
 
 `INPUT=$1`
